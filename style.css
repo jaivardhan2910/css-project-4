@@ -1,0 +1,94 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial;
+}
+header{
+    background-color: black;
+    text-align: center;
+    height: 100px;
+}
+h1{
+    color: white;
+    padding-top: 30px;
+}
+.main{
+    background-image: url("car.jpeg");
+    height: 400px;
+    
+}
+h2{
+    color: rgba(28, 2, 2, 0.842);
+    text-shadow: 2px 3px 20px rgb(20, 14, 14);
+    padding-top: 80px;
+    margin-left: 75px;
+}
+.buy{
+    margin-top: 15px;
+    height: 30px;
+    width: 300px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: rgba(13, 0, 255, 0.199);
+     margin-left: 50px;
+}
+.buy:hover{
+    background-color: rgba(0, 255, 42, 0.359);
+    cursor: pointer;
+}
+.car{
+    margin: 20px;
+    text-align: center;
+}
+.main p{
+     margin-left: 90px;
+}
+.card{
+    display: inline-block;
+    width: 250px;
+    margin: 10px;
+    background: white;
+    border: 1px solid lightgray;
+    box-shadow: 0 4px 10px gray;
+    padding: 10px;
+    border-radius: 60px;
+}
+.card:hover{
+     box-shadow: 0 4px 30px rgb(49, 2, 2);
+}
+
+.card img {
+    height: 150px;
+    width: 100%;
+    /* border: 1px solid lightgray; */
+    border-radius: 30px;
+}
+h3 {
+    display: block;
+    font-size: 1.17em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+    
+}
+.card button {
+    padding: 8px 15px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.card button:hover{
+    cursor: pointer;
+    background-color: rgb(2, 48, 33);
+}
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    height: 60px;
+    padding-top: 20px;
+}
